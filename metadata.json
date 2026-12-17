@@ -1,0 +1,6 @@
+{
+  "name": "GWITC Angola – Educação & Treinamento Profissional",
+  "description": "Portal institucional da GWITC (Green Ward International Training & Consultancy) em Luanda, Angola: sistema de aprendizagem bilíngue, certificações NEBOSH, IOSH, OSHA, portfólio e contacto.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
